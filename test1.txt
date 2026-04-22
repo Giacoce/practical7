@@ -1,0 +1,2846 @@
+No.     Time           Source                Destination           Protocol Length Info
+     11 0.000239       10.200.51.18          10.216.34.16          UDP      77     20115 → 20110 Len=35
+
+Frame 11: 77 bytes on wire (616 bits), 77 bytes captured (616 bits) on interface unknown, id 0
+Ethernet II, Src: VMware_93:7b:ae (00:50:56:93:7b:ae), Dst: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+    Destination: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        Address: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.200.51.18, Dst: 10.216.34.16
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+    Total Length: 63
+    Identification: 0x32e8 (13032)
+    010. .... = Flags: 0x2, Don't fragment
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: UDP (17)
+    Header Checksum: 0x9d04 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.200.51.18
+    Destination Address: 10.216.34.16
+User Datagram Protocol, Src Port: 20115, Dst Port: 20110
+Data (35 bytes)
+
+0000  2a 4f 20 57 20 30 20 4e 3a 63 79 61 6e 20 30 20   *O W 0 N:cyan 0 
+0010  31 30 2e 32 30 30 2e 35 31 2e 31 38 3a 32 30 31   10.200.51.18:201
+0020  31 35 20                                          15 
+    Data: 2a4f20572030204e3a6379616e20302031302e3230302e35312e31383a323031313520
+    [Length: 35]
+
+No.     Time           Source                Destination           Protocol Length Info
+    139 0.003450       10.216.34.16          10.200.51.18          ICMP     105    Destination unreachable (Port unreachable)
+
+Frame 139: 105 bytes on wire (840 bits), 105 bytes captured (840 bits) on interface unknown, id 0
+Ethernet II, Src: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e), Dst: VMware_93:7b:ae (00:50:56:93:7b:ae)
+    Destination: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        Address: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.216.34.16, Dst: 10.200.51.18
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0xc0 (DSCP: CS6, ECN: Not-ECT)
+    Total Length: 91
+    Identification: 0x3548 (13640)
+    000. .... = Flags: 0x0
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 62
+    Protocol: ICMP (1)
+    Header Checksum: 0xdbd8 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.216.34.16
+    Destination Address: 10.200.51.18
+Internet Control Message Protocol
+    Type: 3 (Destination unreachable)
+    Code: 3 (Port unreachable)
+    Checksum: 0x67fb [correct]
+    [Checksum Status: Good]
+    Unused: 00000000
+    Internet Protocol Version 4, Src: 10.200.51.18, Dst: 10.216.34.16
+        0100 .... = Version: 4
+        .... 0101 = Header Length: 20 bytes (5)
+        Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        Total Length: 63
+        Identification: 0x32e8 (13032)
+        010. .... = Flags: 0x2, Don't fragment
+        ...0 0000 0000 0000 = Fragment Offset: 0
+        Time to Live: 62
+        Protocol: UDP (17)
+        Header Checksum: 0x9f04 [validation disabled]
+        [Header checksum status: Unverified]
+        Source Address: 10.200.51.18
+        Destination Address: 10.216.34.16
+    User Datagram Protocol, Src Port: 20115, Dst Port: 20110
+Data (35 bytes)
+
+0000  2a 4f 20 57 20 30 20 4e 3a 63 79 61 6e 20 30 20   *O W 0 N:cyan 0 
+0010  31 30 2e 32 30 30 2e 35 31 2e 31 38 3a 32 30 31   10.200.51.18:201
+0020  31 35 20                                          15 
+    Data: 2a4f20572030204e3a6379616e20302031302e3230302e35312e31383a323031313520
+    [Length: 35]
+
+No.     Time           Source                Destination           Protocol Length Info
+    396 4.337142       10.200.51.18          10.216.34.16          UDP      81     20114 → 20110 Len=39
+
+Frame 396: 81 bytes on wire (648 bits), 81 bytes captured (648 bits) on interface unknown, id 0
+Ethernet II, Src: VMware_93:7b:ae (00:50:56:93:7b:ae), Dst: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+    Destination: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        Address: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.200.51.18, Dst: 10.216.34.16
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+    Total Length: 67
+    Identification: 0x40ea (16618)
+    010. .... = Flags: 0x2, Don't fragment
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: UDP (17)
+    Header Checksum: 0x8efe [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.200.51.18
+    Destination Address: 10.216.34.16
+User Datagram Protocol, Src Port: 20114, Dst Port: 20110
+Data (39 bytes)
+
+0000  2a 24 20 49 20 35 20 57 65 6c 63 6f 6d 65 20 74   *$ I 5 Welcome t
+0010  6f 20 74 68 65 20 43 52 4e 20 54 65 73 74 20 4e   o the CRN Test N
+0020  65 74 77 6f 72 6b 20                              etwork 
+    Data: 2a24204920352057656c636f6d6520746f207468652043524e2054657374204e6574776f…
+    [Length: 39]
+
+No.     Time           Source                Destination           Protocol Length Info
+    527 4.341175       10.216.34.16          10.200.51.18          ICMP     109    Destination unreachable (Port unreachable)
+
+Frame 527: 109 bytes on wire (872 bits), 109 bytes captured (872 bits) on interface unknown, id 0
+Ethernet II, Src: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e), Dst: VMware_93:7b:ae (00:50:56:93:7b:ae)
+    Destination: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        Address: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.216.34.16, Dst: 10.200.51.18
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0xc0 (DSCP: CS6, ECN: Not-ECT)
+    Total Length: 95
+    Identification: 0x370e (14094)
+    000. .... = Flags: 0x0
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 62
+    Protocol: ICMP (1)
+    Header Checksum: 0xda0e [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.216.34.16
+    Destination Address: 10.200.51.18
+Internet Control Message Protocol
+    Type: 3 (Destination unreachable)
+    Code: 3 (Port unreachable)
+    Checksum: 0x67ff [correct]
+    [Checksum Status: Good]
+    Unused: 00000000
+    Internet Protocol Version 4, Src: 10.200.51.18, Dst: 10.216.34.16
+        0100 .... = Version: 4
+        .... 0101 = Header Length: 20 bytes (5)
+        Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        Total Length: 67
+        Identification: 0x40ea (16618)
+        010. .... = Flags: 0x2, Don't fragment
+        ...0 0000 0000 0000 = Fragment Offset: 0
+        Time to Live: 62
+        Protocol: UDP (17)
+        Header Checksum: 0x90fe [validation disabled]
+        [Header checksum status: Unverified]
+        Source Address: 10.200.51.18
+        Destination Address: 10.216.34.16
+    User Datagram Protocol, Src Port: 20114, Dst Port: 20110
+Data (39 bytes)
+
+0000  2a 24 20 49 20 35 20 57 65 6c 63 6f 6d 65 20 74   *$ I 5 Welcome t
+0010  6f 20 74 68 65 20 43 52 4e 20 54 65 73 74 20 4e   o the CRN Test N
+0020  65 74 77 6f 72 6b 20                              etwork 
+    Data: 2a24204920352057656c636f6d6520746f207468652043524e2054657374204e6574776f…
+    [Length: 39]
+
+No.     Time           Source                Destination           Protocol Length Info
+    781 8.181424       10.200.51.18          10.216.34.16          UDP      111    20113 → 20110 Len=69
+
+Frame 781: 111 bytes on wire (888 bits), 111 bytes captured (888 bits) on interface unknown, id 0
+Ethernet II, Src: VMware_93:7b:ae (00:50:56:93:7b:ae), Dst: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+    Destination: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        Address: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.200.51.18, Dst: 10.216.34.16
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+    Total Length: 97
+    Identification: 0x475c (18268)
+    010. .... = Flags: 0x2, Don't fragment
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: UDP (17)
+    Header Checksum: 0x886e [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.200.51.18
+    Destination Address: 10.216.34.16
+User Datagram Protocol, Src Port: 20113, Dst Port: 20110
+Data (69 bytes)
+
+0000  2a 41 20 4e 20 32 34 31 66 33 39 63 64 64 66 64   *A N 241f39cddfd
+0010  61 66 38 38 61 61 33 33 39 66 36 65 62 38 62 35   af88aa339f6eb8b5
+0020  31 39 33 33 34 65 61 61 37 35 35 30 61 32 64 38   19334eaa7550a2d8
+0030  64 30 66 64 61 63 38 30 36 35 34 36 63 63 38 36   d0fdac806546cc86
+0040  66 38 33 66 30                                    f83f0
+    Data: 2a41204e2032343166333963646466646166383861613333396636656238623531393333…
+    [Length: 69]
+
+No.     Time           Source                Destination           Protocol Length Info
+    890 8.184800       10.216.34.16          10.200.51.18          ICMP     139    Destination unreachable (Port unreachable)
+
+Frame 890: 139 bytes on wire (1112 bits), 139 bytes captured (1112 bits) on interface unknown, id 0
+Ethernet II, Src: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e), Dst: VMware_93:7b:ae (00:50:56:93:7b:ae)
+    Destination: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        Address: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.216.34.16, Dst: 10.200.51.18
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0xc0 (DSCP: CS6, ECN: Not-ECT)
+    Total Length: 125
+    Identification: 0x374c (14156)
+    000. .... = Flags: 0x0
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 62
+    Protocol: ICMP (1)
+    Header Checksum: 0xd9b2 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.216.34.16
+    Destination Address: 10.200.51.18
+Internet Control Message Protocol
+    Type: 3 (Destination unreachable)
+    Code: 3 (Port unreachable)
+    Checksum: 0x681d [correct]
+    [Checksum Status: Good]
+    Unused: 00000000
+    Internet Protocol Version 4, Src: 10.200.51.18, Dst: 10.216.34.16
+        0100 .... = Version: 4
+        .... 0101 = Header Length: 20 bytes (5)
+        Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        Total Length: 97
+        Identification: 0x475c (18268)
+        010. .... = Flags: 0x2, Don't fragment
+        ...0 0000 0000 0000 = Fragment Offset: 0
+        Time to Live: 62
+        Protocol: UDP (17)
+        Header Checksum: 0x8a6e [validation disabled]
+        [Header checksum status: Unverified]
+        Source Address: 10.200.51.18
+        Destination Address: 10.216.34.16
+    User Datagram Protocol, Src Port: 20113, Dst Port: 20110
+Data (69 bytes)
+
+0000  2a 41 20 4e 20 32 34 31 66 33 39 63 64 64 66 64   *A N 241f39cddfd
+0010  61 66 38 38 61 61 33 33 39 66 36 65 62 38 62 35   af88aa339f6eb8b5
+0020  31 39 33 33 34 65 61 61 37 35 35 30 61 32 64 38   19334eaa7550a2d8
+0030  64 30 66 64 61 63 38 30 36 35 34 36 63 63 38 36   d0fdac806546cc86
+0040  66 38 33 66 30                                    f83f0
+    Data: 2a41204e2032343166333963646466646166383861613333396636656238623531393333…
+    [Length: 69]
+
+No.     Time           Source                Destination           Protocol Length Info
+   1168 12.473357      10.200.51.18          10.216.34.16          UDP      81     20112 → 20110 Len=39
+
+Frame 1168: 81 bytes on wire (648 bits), 81 bytes captured (648 bits) on interface unknown, id 0
+Ethernet II, Src: VMware_93:7b:ae (00:50:56:93:7b:ae), Dst: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+    Destination: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        Address: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.200.51.18, Dst: 10.216.34.16
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+    Total Length: 67
+    Identification: 0x57b6 (22454)
+    010. .... = Flags: 0x2, Don't fragment
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: UDP (17)
+    Header Checksum: 0x7832 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.200.51.18
+    Destination Address: 10.216.34.16
+User Datagram Protocol, Src Port: 20112, Dst Port: 20110
+Data (39 bytes)
+
+0000  2a 48 20 49 20 35 20 57 65 6c 63 6f 6d 65 20 74   *H I 5 Welcome t
+0010  6f 20 74 68 65 20 43 52 4e 20 54 65 73 74 20 4e   o the CRN Test N
+0020  65 74 77 6f 72 6b 20                              etwork 
+    Data: 2a48204920352057656c636f6d6520746f207468652043524e2054657374204e6574776f…
+    [Length: 39]
+
+No.     Time           Source                Destination           Protocol Length Info
+   1359 12.478245      10.216.34.16          10.200.51.18          ICMP     109    Destination unreachable (Port unreachable)
+
+Frame 1359: 109 bytes on wire (872 bits), 109 bytes captured (872 bits) on interface unknown, id 0
+Ethernet II, Src: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e), Dst: VMware_93:7b:ae (00:50:56:93:7b:ae)
+    Destination: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        Address: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.216.34.16, Dst: 10.200.51.18
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0xc0 (DSCP: CS6, ECN: Not-ECT)
+    Total Length: 95
+    Identification: 0x3b30 (15152)
+    000. .... = Flags: 0x0
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 62
+    Protocol: ICMP (1)
+    Header Checksum: 0xd5ec [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.216.34.16
+    Destination Address: 10.200.51.18
+Internet Control Message Protocol
+    Type: 3 (Destination unreachable)
+    Code: 3 (Port unreachable)
+    Checksum: 0x67ff [correct]
+    [Checksum Status: Good]
+    Unused: 00000000
+    Internet Protocol Version 4, Src: 10.200.51.18, Dst: 10.216.34.16
+        0100 .... = Version: 4
+        .... 0101 = Header Length: 20 bytes (5)
+        Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        Total Length: 67
+        Identification: 0x57b6 (22454)
+        010. .... = Flags: 0x2, Don't fragment
+        ...0 0000 0000 0000 = Fragment Offset: 0
+        Time to Live: 62
+        Protocol: UDP (17)
+        Header Checksum: 0x7a32 [validation disabled]
+        [Header checksum status: Unverified]
+        Source Address: 10.200.51.18
+        Destination Address: 10.216.34.16
+    User Datagram Protocol, Src Port: 20112, Dst Port: 20110
+Data (39 bytes)
+
+0000  2a 48 20 49 20 35 20 57 65 6c 63 6f 6d 65 20 74   *H I 5 Welcome t
+0010  6f 20 74 68 65 20 43 52 4e 20 54 65 73 74 20 4e   o the CRN Test N
+0020  65 74 77 6f 72 6b 20                              etwork 
+    Data: 2a48204920352057656c636f6d6520746f207468652043524e2054657374204e6574776f…
+    [Length: 39]
+
+No.     Time           Source                Destination           Protocol Length Info
+   1553 18.476680      10.200.51.18          10.216.34.16          UDP      76     20111 → 20110 Len=34
+
+Frame 1553: 76 bytes on wire (608 bits), 76 bytes captured (608 bits) on interface unknown, id 0
+Ethernet II, Src: VMware_93:7b:ae (00:50:56:93:7b:ae), Dst: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+    Destination: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        Address: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.200.51.18, Dst: 10.216.34.16
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+    Total Length: 62
+    Identification: 0x5d70 (23920)
+    010. .... = Flags: 0x2, Don't fragment
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: UDP (17)
+    Header Checksum: 0x727d [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.200.51.18
+    Destination Address: 10.216.34.16
+User Datagram Protocol, Src Port: 20111, Dst Port: 20110
+Data (34 bytes)
+
+0000  2a 3c 20 57 20 30 20 4e 3a 72 65 64 20 30 20 31   *< W 0 N:red 0 1
+0010  30 2e 32 30 30 2e 35 31 2e 31 38 3a 32 30 31 31   0.200.51.18:2011
+0020  31 20                                             1 
+    Data: 2a3c20572030204e3a72656420302031302e3230302e35312e31383a323031313120
+    [Length: 34]
+
+No.     Time           Source                Destination           Protocol Length Info
+   1670 18.479853      10.216.34.16          10.200.51.18          ICMP     104    Destination unreachable (Port unreachable)
+
+Frame 1670: 104 bytes on wire (832 bits), 104 bytes captured (832 bits) on interface unknown, id 0
+Ethernet II, Src: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e), Dst: VMware_93:7b:ae (00:50:56:93:7b:ae)
+    Destination: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        Address: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.216.34.16, Dst: 10.200.51.18
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0xc0 (DSCP: CS6, ECN: Not-ECT)
+    Total Length: 90
+    Identification: 0x3b68 (15208)
+    000. .... = Flags: 0x0
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 62
+    Protocol: ICMP (1)
+    Header Checksum: 0xd5b9 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.216.34.16
+    Destination Address: 10.200.51.18
+Internet Control Message Protocol
+    Type: 3 (Destination unreachable)
+    Code: 3 (Port unreachable)
+    Checksum: 0x67fa [correct]
+    [Checksum Status: Good]
+    Unused: 00000000
+    Internet Protocol Version 4, Src: 10.200.51.18, Dst: 10.216.34.16
+        0100 .... = Version: 4
+        .... 0101 = Header Length: 20 bytes (5)
+        Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        Total Length: 62
+        Identification: 0x5d70 (23920)
+        010. .... = Flags: 0x2, Don't fragment
+        ...0 0000 0000 0000 = Fragment Offset: 0
+        Time to Live: 62
+        Protocol: UDP (17)
+        Header Checksum: 0x747d [validation disabled]
+        [Header checksum status: Unverified]
+        Source Address: 10.200.51.18
+        Destination Address: 10.216.34.16
+    User Datagram Protocol, Src Port: 20111, Dst Port: 20110
+Data (34 bytes)
+
+0000  2a 3c 20 57 20 30 20 4e 3a 72 65 64 20 30 20 31   *< W 0 N:red 0 1
+0010  30 2e 32 30 30 2e 35 31 2e 31 38 3a 32 30 31 31   0.200.51.18:2011
+0020  31 20                                             1 
+    Data: 2a3c20572030204e3a72656420302031302e3230302e35312e31383a323031313120
+    [Length: 34]
+
+No.     Time           Source                Destination           Protocol Length Info
+   1938 20.051439      10.200.51.18          10.216.34.16          UDP      81     20116 → 20110 Len=39
+
+Frame 1938: 81 bytes on wire (648 bits), 81 bytes captured (648 bits) on interface unknown, id 0
+Ethernet II, Src: VMware_93:7b:ae (00:50:56:93:7b:ae), Dst: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+    Destination: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        Address: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.200.51.18, Dst: 10.216.34.16
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+    Total Length: 67
+    Identification: 0x6325 (25381)
+    010. .... = Flags: 0x2, Don't fragment
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: UDP (17)
+    Header Checksum: 0x6cc3 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.200.51.18
+    Destination Address: 10.216.34.16
+User Datagram Protocol, Src Port: 20116, Dst Port: 20110
+Data (39 bytes)
+
+0000  2a 4d 20 49 20 35 20 57 65 6c 63 6f 6d 65 20 74   *M I 5 Welcome t
+0010  6f 20 74 68 65 20 43 52 4e 20 54 65 73 74 20 4e   o the CRN Test N
+0020  65 74 77 6f 72 6b 20                              etwork 
+    Data: 2a4d204920352057656c636f6d6520746f207468652043524e2054657374204e6574776f…
+    [Length: 39]
+
+No.     Time           Source                Destination           Protocol Length Info
+   2139 20.056211      10.216.34.16          10.200.51.18          ICMP     109    Destination unreachable (Port unreachable)
+
+Frame 2139: 109 bytes on wire (872 bits), 109 bytes captured (872 bits) on interface unknown, id 0
+Ethernet II, Src: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e), Dst: VMware_93:7b:ae (00:50:56:93:7b:ae)
+    Destination: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        Address: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.216.34.16, Dst: 10.200.51.18
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0xc0 (DSCP: CS6, ECN: Not-ECT)
+    Total Length: 95
+    Identification: 0x3c52 (15442)
+    000. .... = Flags: 0x0
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 62
+    Protocol: ICMP (1)
+    Header Checksum: 0xd4ca [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.216.34.16
+    Destination Address: 10.200.51.18
+Internet Control Message Protocol
+    Type: 3 (Destination unreachable)
+    Code: 3 (Port unreachable)
+    Checksum: 0x67ff [correct]
+    [Checksum Status: Good]
+    Unused: 00000000
+    Internet Protocol Version 4, Src: 10.200.51.18, Dst: 10.216.34.16
+        0100 .... = Version: 4
+        .... 0101 = Header Length: 20 bytes (5)
+        Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        Total Length: 67
+        Identification: 0x6325 (25381)
+        010. .... = Flags: 0x2, Don't fragment
+        ...0 0000 0000 0000 = Fragment Offset: 0
+        Time to Live: 62
+        Protocol: UDP (17)
+        Header Checksum: 0x6ec3 [validation disabled]
+        [Header checksum status: Unverified]
+        Source Address: 10.200.51.18
+        Destination Address: 10.216.34.16
+    User Datagram Protocol, Src Port: 20116, Dst Port: 20110
+Data (39 bytes)
+
+0000  2a 4d 20 49 20 35 20 57 65 6c 63 6f 6d 65 20 74   *M I 5 Welcome t
+0010  6f 20 74 68 65 20 43 52 4e 20 54 65 73 74 20 4e   o the CRN Test N
+0020  65 74 77 6f 72 6b 20                              etwork 
+    Data: 2a4d204920352057656c636f6d6520746f207468652043524e2054657374204e6574776f…
+    [Length: 39]
+
+No.     Time           Source                Destination           Protocol Length Info
+   2323 22.985741      10.200.51.18          10.216.34.16          UDP      81     20110 → 20110 Len=39
+
+Frame 2323: 81 bytes on wire (648 bits), 81 bytes captured (648 bits) on interface unknown, id 0
+Ethernet II, Src: VMware_93:7b:ae (00:50:56:93:7b:ae), Dst: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+    Destination: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        Address: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.200.51.18, Dst: 10.216.34.16
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+    Total Length: 67
+    Identification: 0x6857 (26711)
+    010. .... = Flags: 0x2, Don't fragment
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: UDP (17)
+    Header Checksum: 0x6791 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.200.51.18
+    Destination Address: 10.216.34.16
+User Datagram Protocol, Src Port: 20110, Dst Port: 20110
+Data (39 bytes)
+
+0000  2a 39 20 49 20 35 20 57 65 6c 63 6f 6d 65 20 74   *9 I 5 Welcome t
+0010  6f 20 74 68 65 20 43 52 4e 20 54 65 73 74 20 4e   o the CRN Test N
+0020  65 74 77 6f 72 6b 20                              etwork 
+    Data: 2a39204920352057656c636f6d6520746f207468652043524e2054657374204e6574776f…
+    [Length: 39]
+
+No.     Time           Source                Destination           Protocol Length Info
+   2435 22.988890      10.216.34.16          10.200.51.18          ICMP     109    Destination unreachable (Port unreachable)
+
+Frame 2435: 109 bytes on wire (872 bits), 109 bytes captured (872 bits) on interface unknown, id 0
+Ethernet II, Src: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e), Dst: VMware_93:7b:ae (00:50:56:93:7b:ae)
+    Destination: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        Address: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.216.34.16, Dst: 10.200.51.18
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0xc0 (DSCP: CS6, ECN: Not-ECT)
+    Total Length: 95
+    Identification: 0x3d4c (15692)
+    000. .... = Flags: 0x0
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 62
+    Protocol: ICMP (1)
+    Header Checksum: 0xd3d0 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.216.34.16
+    Destination Address: 10.200.51.18
+Internet Control Message Protocol
+    Type: 3 (Destination unreachable)
+    Code: 3 (Port unreachable)
+    Checksum: 0x67ff [correct]
+    [Checksum Status: Good]
+    Unused: 00000000
+    Internet Protocol Version 4, Src: 10.200.51.18, Dst: 10.216.34.16
+        0100 .... = Version: 4
+        .... 0101 = Header Length: 20 bytes (5)
+        Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        Total Length: 67
+        Identification: 0x6857 (26711)
+        010. .... = Flags: 0x2, Don't fragment
+        ...0 0000 0000 0000 = Fragment Offset: 0
+        Time to Live: 62
+        Protocol: UDP (17)
+        Header Checksum: 0x6991 [validation disabled]
+        [Header checksum status: Unverified]
+        Source Address: 10.200.51.18
+        Destination Address: 10.216.34.16
+    User Datagram Protocol, Src Port: 20110, Dst Port: 20110
+Data (39 bytes)
+
+0000  2a 39 20 49 20 35 20 57 65 6c 63 6f 6d 65 20 74   *9 I 5 Welcome t
+0010  6f 20 74 68 65 20 43 52 4e 20 54 65 73 74 20 4e   o the CRN Test N
+0020  65 74 77 6f 72 6b 20                              etwork 
+    Data: 2a39204920352057656c636f6d6520746f207468652043524e2054657374204e6574776f…
+    [Length: 39]
+
+No.     Time           Source                Destination           Protocol Length Info
+   2698 24.171660      10.216.34.16          10.200.51.18          DNS      93     Standard query 0xe201 TXT google.com OPT
+
+Frame 2698: 93 bytes on wire (744 bits), 93 bytes captured (744 bits) on interface unknown, id 0
+Ethernet II, Src: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e), Dst: VMware_93:7b:ae (00:50:56:93:7b:ae)
+    Destination: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        Address: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.216.34.16, Dst: 10.200.51.18
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+    Total Length: 79
+    Identification: 0x349b (13467)
+    000. .... = Flags: 0x0
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 62
+    Protocol: UDP (17)
+    Header Checksum: 0xdd41 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.216.34.16
+    Destination Address: 10.200.51.18
+User Datagram Protocol, Src Port: 48092, Dst Port: 53
+Domain Name System (query)
+
+No.     Time           Source                Destination           Protocol Length Info
+   2699 24.173501      10.200.51.18          10.216.34.16          DNS      106    Standard query response 0xe201 TXT google.com TXT
+
+Frame 2699: 106 bytes on wire (848 bits), 106 bytes captured (848 bits) on interface unknown, id 0
+Ethernet II, Src: VMware_93:7b:ae (00:50:56:93:7b:ae), Dst: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+    Destination: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        Address: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.200.51.18, Dst: 10.216.34.16
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+    Total Length: 92
+    Identification: 0x6959 (26969)
+    010. .... = Flags: 0x2, Don't fragment
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: UDP (17)
+    Header Checksum: 0x6676 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.200.51.18
+    Destination Address: 10.216.34.16
+User Datagram Protocol, Src Port: 53, Dst Port: 48092
+Domain Name System (response)
+
+No.     Time           Source                Destination           Protocol Length Info
+   2710 25.008789      10.200.51.18          10.216.34.16          UDP      81     20115 → 20110 Len=39
+
+Frame 2710: 81 bytes on wire (648 bits), 81 bytes captured (648 bits) on interface unknown, id 0
+Ethernet II, Src: VMware_93:7b:ae (00:50:56:93:7b:ae), Dst: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+    Destination: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        Address: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.200.51.18, Dst: 10.216.34.16
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+    Total Length: 67
+    Identification: 0x6a67 (27239)
+    010. .... = Flags: 0x2, Don't fragment
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: UDP (17)
+    Header Checksum: 0x6581 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.200.51.18
+    Destination Address: 10.216.34.16
+User Datagram Protocol, Src Port: 20115, Dst Port: 20110
+Data (39 bytes)
+
+0000  2a 7a 20 49 20 35 20 57 65 6c 63 6f 6d 65 20 74   *z I 5 Welcome t
+0010  6f 20 74 68 65 20 43 52 4e 20 54 65 73 74 20 4e   o the CRN Test N
+0020  65 74 77 6f 72 6b 20                              etwork 
+    Data: 2a7a204920352057656c636f6d6520746f207468652043524e2054657374204e6574776f…
+    [Length: 39]
+
+No.     Time           Source                Destination           Protocol Length Info
+   2796 25.011896      10.216.34.16          10.200.51.18          ICMP     109    Destination unreachable (Port unreachable)
+
+Frame 2796: 109 bytes on wire (872 bits), 109 bytes captured (872 bits) on interface unknown, id 0
+Ethernet II, Src: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e), Dst: VMware_93:7b:ae (00:50:56:93:7b:ae)
+    Destination: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        Address: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.216.34.16, Dst: 10.200.51.18
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0xc0 (DSCP: CS6, ECN: Not-ECT)
+    Total Length: 95
+    Identification: 0x3eec (16108)
+    000. .... = Flags: 0x0
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 62
+    Protocol: ICMP (1)
+    Header Checksum: 0xd230 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.216.34.16
+    Destination Address: 10.200.51.18
+Internet Control Message Protocol
+    Type: 3 (Destination unreachable)
+    Code: 3 (Port unreachable)
+    Checksum: 0x67ff [correct]
+    [Checksum Status: Good]
+    Unused: 00000000
+    Internet Protocol Version 4, Src: 10.200.51.18, Dst: 10.216.34.16
+        0100 .... = Version: 4
+        .... 0101 = Header Length: 20 bytes (5)
+        Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        Total Length: 67
+        Identification: 0x6a67 (27239)
+        010. .... = Flags: 0x2, Don't fragment
+        ...0 0000 0000 0000 = Fragment Offset: 0
+        Time to Live: 62
+        Protocol: UDP (17)
+        Header Checksum: 0x6781 [validation disabled]
+        [Header checksum status: Unverified]
+        Source Address: 10.200.51.18
+        Destination Address: 10.216.34.16
+    User Datagram Protocol, Src Port: 20115, Dst Port: 20110
+Data (39 bytes)
+
+0000  2a 7a 20 49 20 35 20 57 65 6c 63 6f 6d 65 20 74   *z I 5 Welcome t
+0010  6f 20 74 68 65 20 43 52 4e 20 54 65 73 74 20 4e   o the CRN Test N
+0020  65 74 77 6f 72 6b 20                              etwork 
+    Data: 2a7a204920352057656c636f6d6520746f207468652043524e2054657374204e6574776f…
+    [Length: 39]
+
+No.     Time           Source                Destination           Protocol Length Info
+   3095 29.347593      10.200.51.18          10.216.34.16          UDP      79     20114 → 20110 Len=37
+
+Frame 3095: 79 bytes on wire (632 bits), 79 bytes captured (632 bits) on interface unknown, id 0
+Ethernet II, Src: VMware_93:7b:ae (00:50:56:93:7b:ae), Dst: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+    Destination: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        Address: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.200.51.18, Dst: 10.216.34.16
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+    Total Length: 65
+    Identification: 0x74f3 (29939)
+    010. .... = Flags: 0x2, Don't fragment
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: UDP (17)
+    Header Checksum: 0x5af7 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.200.51.18
+    Destination Address: 10.216.34.16
+User Datagram Protocol, Src Port: 20114, Dst Port: 20110
+Data (37 bytes)
+
+0000  2a 28 20 57 20 30 20 4e 3a 79 65 6c 6c 6f 77 20   *( W 0 N:yellow 
+0010  30 20 31 30 2e 32 30 30 2e 35 31 2e 31 38 3a 32   0 10.200.51.18:2
+0020  30 31 31 34 20                                    0114 
+    Data: 2a2820572030204e3a79656c6c6f7720302031302e3230302e35312e31383a3230313134…
+    [Length: 37]
+
+No.     Time           Source                Destination           Protocol Length Info
+   3253 29.350770      10.216.34.16          10.200.51.18          ICMP     107    Destination unreachable (Port unreachable)
+
+Frame 3253: 107 bytes on wire (856 bits), 107 bytes captured (856 bits) on interface unknown, id 0
+Ethernet II, Src: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e), Dst: VMware_93:7b:ae (00:50:56:93:7b:ae)
+    Destination: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        Address: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.216.34.16, Dst: 10.200.51.18
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0xc0 (DSCP: CS6, ECN: Not-ECT)
+    Total Length: 93
+    Identification: 0x3f5e (16222)
+    000. .... = Flags: 0x0
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 62
+    Protocol: ICMP (1)
+    Header Checksum: 0xd1c0 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.216.34.16
+    Destination Address: 10.200.51.18
+Internet Control Message Protocol
+    Type: 3 (Destination unreachable)
+    Code: 3 (Port unreachable)
+    Checksum: 0x67fd [correct]
+    [Checksum Status: Good]
+    Unused: 00000000
+    Internet Protocol Version 4, Src: 10.200.51.18, Dst: 10.216.34.16
+        0100 .... = Version: 4
+        .... 0101 = Header Length: 20 bytes (5)
+        Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        Total Length: 65
+        Identification: 0x74f3 (29939)
+        010. .... = Flags: 0x2, Don't fragment
+        ...0 0000 0000 0000 = Fragment Offset: 0
+        Time to Live: 62
+        Protocol: UDP (17)
+        Header Checksum: 0x5cf7 [validation disabled]
+        [Header checksum status: Unverified]
+        Source Address: 10.200.51.18
+        Destination Address: 10.216.34.16
+    User Datagram Protocol, Src Port: 20114, Dst Port: 20110
+Data (37 bytes)
+
+0000  2a 28 20 57 20 30 20 4e 3a 79 65 6c 6c 6f 77 20   *( W 0 N:yellow 
+0010  30 20 31 30 2e 32 30 30 2e 35 31 2e 31 38 3a 32   0 10.200.51.18:2
+0020  30 31 31 34 20                                    0114 
+    Data: 2a2820572030204e3a79656c6c6f7720302031302e3230302e35312e31383a3230313134…
+    [Length: 37]
+
+No.     Time           Source                Destination           Protocol Length Info
+   3480 33.191813      10.200.51.18          10.216.34.16          UDP      77     20113 → 20110 Len=35
+
+Frame 3480: 77 bytes on wire (616 bits), 77 bytes captured (616 bits) on interface unknown, id 0
+Ethernet II, Src: VMware_93:7b:ae (00:50:56:93:7b:ae), Dst: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+    Destination: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        Address: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.200.51.18, Dst: 10.216.34.16
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+    Total Length: 63
+    Identification: 0x7769 (30569)
+    010. .... = Flags: 0x2, Don't fragment
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: UDP (17)
+    Header Checksum: 0x5883 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.200.51.18
+    Destination Address: 10.216.34.16
+User Datagram Protocol, Src Port: 20113, Dst Port: 20110
+Data (35 bytes)
+
+0000  2a 22 20 57 20 30 20 4e 3a 62 6c 75 65 20 30 20   *" W 0 N:blue 0 
+0010  31 30 2e 32 30 30 2e 35 31 2e 31 38 3a 32 30 31   10.200.51.18:201
+0020  31 33 20                                          13 
+    Data: 2a2220572030204e3a626c756520302031302e3230302e35312e31383a323031313320
+    [Length: 35]
+
+No.     Time           Source                Destination           Protocol Length Info
+   3641 33.194941      10.216.34.16          10.200.51.18          ICMP     105    Destination unreachable (Port unreachable)
+
+Frame 3641: 105 bytes on wire (840 bits), 105 bytes captured (840 bits) on interface unknown, id 0
+Ethernet II, Src: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e), Dst: VMware_93:7b:ae (00:50:56:93:7b:ae)
+    Destination: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        Address: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.216.34.16, Dst: 10.200.51.18
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0xc0 (DSCP: CS6, ECN: Not-ECT)
+    Total Length: 91
+    Identification: 0x411f (16671)
+    000. .... = Flags: 0x0
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 62
+    Protocol: ICMP (1)
+    Header Checksum: 0xd001 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.216.34.16
+    Destination Address: 10.200.51.18
+Internet Control Message Protocol
+    Type: 3 (Destination unreachable)
+    Code: 3 (Port unreachable)
+    Checksum: 0x67fb [correct]
+    [Checksum Status: Good]
+    Unused: 00000000
+    Internet Protocol Version 4, Src: 10.200.51.18, Dst: 10.216.34.16
+        0100 .... = Version: 4
+        .... 0101 = Header Length: 20 bytes (5)
+        Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        Total Length: 63
+        Identification: 0x7769 (30569)
+        010. .... = Flags: 0x2, Don't fragment
+        ...0 0000 0000 0000 = Fragment Offset: 0
+        Time to Live: 62
+        Protocol: UDP (17)
+        Header Checksum: 0x5a83 [validation disabled]
+        [Header checksum status: Unverified]
+        Source Address: 10.200.51.18
+        Destination Address: 10.216.34.16
+    User Datagram Protocol, Src Port: 20113, Dst Port: 20110
+Data (35 bytes)
+
+0000  2a 22 20 57 20 30 20 4e 3a 62 6c 75 65 20 30 20   *" W 0 N:blue 0 
+0010  31 30 2e 32 30 30 2e 35 31 2e 31 38 3a 32 30 31   10.200.51.18:201
+0020  31 33 20                                          13 
+    Data: 2a2220572030204e3a626c756520302031302e3230302e35312e31383a323031313320
+    [Length: 35]
+
+No.     Time           Source                Destination           Protocol Length Info
+   3868 37.483607      10.200.51.18          10.216.34.16          UDP      81     20112 → 20110 Len=39
+
+Frame 3868: 81 bytes on wire (648 bits), 81 bytes captured (648 bits) on interface unknown, id 0
+Ethernet II, Src: VMware_93:7b:ae (00:50:56:93:7b:ae), Dst: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+    Destination: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        Address: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.200.51.18, Dst: 10.216.34.16
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+    Total Length: 67
+    Identification: 0x87b8 (34744)
+    010. .... = Flags: 0x2, Don't fragment
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: UDP (17)
+    Header Checksum: 0x4830 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.200.51.18
+    Destination Address: 10.216.34.16
+User Datagram Protocol, Src Port: 20112, Dst Port: 20110
+Data (39 bytes)
+
+0000  2a 57 20 49 20 35 20 57 65 6c 63 6f 6d 65 20 74   *W I 5 Welcome t
+0010  6f 20 74 68 65 20 43 52 4e 20 54 65 73 74 20 4e   o the CRN Test N
+0020  65 74 77 6f 72 6b 20                              etwork 
+    Data: 2a57204920352057656c636f6d6520746f207468652043524e2054657374204e6574776f…
+    [Length: 39]
+
+No.     Time           Source                Destination           Protocol Length Info
+   4005 37.486797      10.216.34.16          10.200.51.18          ICMP     109    Destination unreachable (Port unreachable)
+
+Frame 4005: 109 bytes on wire (872 bits), 109 bytes captured (872 bits) on interface unknown, id 0
+Ethernet II, Src: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e), Dst: VMware_93:7b:ae (00:50:56:93:7b:ae)
+    Destination: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        Address: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.216.34.16, Dst: 10.200.51.18
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0xc0 (DSCP: CS6, ECN: Not-ECT)
+    Total Length: 95
+    Identification: 0x412e (16686)
+    000. .... = Flags: 0x0
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 62
+    Protocol: ICMP (1)
+    Header Checksum: 0xcfee [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.216.34.16
+    Destination Address: 10.200.51.18
+Internet Control Message Protocol
+    Type: 3 (Destination unreachable)
+    Code: 3 (Port unreachable)
+    Checksum: 0x67ff [correct]
+    [Checksum Status: Good]
+    Unused: 00000000
+    Internet Protocol Version 4, Src: 10.200.51.18, Dst: 10.216.34.16
+        0100 .... = Version: 4
+        .... 0101 = Header Length: 20 bytes (5)
+        Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        Total Length: 67
+        Identification: 0x87b8 (34744)
+        010. .... = Flags: 0x2, Don't fragment
+        ...0 0000 0000 0000 = Fragment Offset: 0
+        Time to Live: 62
+        Protocol: UDP (17)
+        Header Checksum: 0x4a30 [validation disabled]
+        [Header checksum status: Unverified]
+        Source Address: 10.200.51.18
+        Destination Address: 10.216.34.16
+    User Datagram Protocol, Src Port: 20112, Dst Port: 20110
+Data (39 bytes)
+
+0000  2a 57 20 49 20 35 20 57 65 6c 63 6f 6d 65 20 74   *W I 5 Welcome t
+0010  6f 20 74 68 65 20 43 52 4e 20 54 65 73 74 20 4e   o the CRN Test N
+0020  65 74 77 6f 72 6b 20                              etwork 
+    Data: 2a57204920352057656c636f6d6520746f207468652043524e2054657374204e6574776f…
+    [Length: 39]
+
+No.     Time           Source                Destination           Protocol Length Info
+   4245 42.808797      10.216.34.16          10.200.51.18          UDP      60     47202 → 46965 Len=1
+
+Frame 4245: 60 bytes on wire (480 bits), 60 bytes captured (480 bits) on interface unknown, id 0
+Ethernet II, Src: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e), Dst: VMware_93:7b:ae (00:50:56:93:7b:ae)
+    Destination: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        Address: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+    Padding: 0000000000000000000000000000000000
+Internet Protocol Version 4, Src: 10.216.34.16, Dst: 10.200.51.18
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+    Total Length: 29
+    Identification: 0xb407 (46087)
+    010. .... = Flags: 0x2, Don't fragment
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 62
+    Protocol: UDP (17)
+    Header Checksum: 0x1e07 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.216.34.16
+    Destination Address: 10.200.51.18
+User Datagram Protocol, Src Port: 47202, Dst Port: 46965
+Data (1 byte)
+
+0000  0a                                                .
+    Data: 0a
+    [Length: 1]
+
+No.     Time           Source                Destination           Protocol Length Info
+   4256 43.485711      10.200.51.18          10.216.34.16          UDP      76     20111 → 20110 Len=34
+
+Frame 4256: 76 bytes on wire (608 bits), 76 bytes captured (608 bits) on interface unknown, id 0
+Ethernet II, Src: VMware_93:7b:ae (00:50:56:93:7b:ae), Dst: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+    Destination: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        Address: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.200.51.18, Dst: 10.216.34.16
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+    Total Length: 62
+    Identification: 0x8dec (36332)
+    010. .... = Flags: 0x2, Don't fragment
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: UDP (17)
+    Header Checksum: 0x4201 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.200.51.18
+    Destination Address: 10.216.34.16
+User Datagram Protocol, Src Port: 20111, Dst Port: 20110
+Data (34 bytes)
+
+0000  2a 6f 20 57 20 30 20 4e 3a 72 65 64 20 30 20 31   *o W 0 N:red 0 1
+0010  30 2e 32 30 30 2e 35 31 2e 31 38 3a 32 30 31 31   0.200.51.18:2011
+0020  31 20                                             1 
+    Data: 2a6f20572030204e3a72656420302031302e3230302e35312e31383a323031313120
+    [Length: 34]
+
+No.     Time           Source                Destination           Protocol Length Info
+   4326 43.488887      10.216.34.16          10.200.51.18          ICMP     104    Destination unreachable (Port unreachable)
+
+Frame 4326: 104 bytes on wire (832 bits), 104 bytes captured (832 bits) on interface unknown, id 0
+Ethernet II, Src: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e), Dst: VMware_93:7b:ae (00:50:56:93:7b:ae)
+    Destination: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        Address: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.216.34.16, Dst: 10.200.51.18
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0xc0 (DSCP: CS6, ECN: Not-ECT)
+    Total Length: 90
+    Identification: 0x4163 (16739)
+    000. .... = Flags: 0x0
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 62
+    Protocol: ICMP (1)
+    Header Checksum: 0xcfbe [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.216.34.16
+    Destination Address: 10.200.51.18
+Internet Control Message Protocol
+    Type: 3 (Destination unreachable)
+    Code: 3 (Port unreachable)
+    Checksum: 0x67fa [correct]
+    [Checksum Status: Good]
+    Unused: 00000000
+    Internet Protocol Version 4, Src: 10.200.51.18, Dst: 10.216.34.16
+        0100 .... = Version: 4
+        .... 0101 = Header Length: 20 bytes (5)
+        Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        Total Length: 62
+        Identification: 0x8dec (36332)
+        010. .... = Flags: 0x2, Don't fragment
+        ...0 0000 0000 0000 = Fragment Offset: 0
+        Time to Live: 62
+        Protocol: UDP (17)
+        Header Checksum: 0x4401 [validation disabled]
+        [Header checksum status: Unverified]
+        Source Address: 10.200.51.18
+        Destination Address: 10.216.34.16
+    User Datagram Protocol, Src Port: 20111, Dst Port: 20110
+Data (34 bytes)
+
+0000  2a 6f 20 57 20 30 20 4e 3a 72 65 64 20 30 20 31   *o W 0 N:red 0 1
+0010  30 2e 32 30 30 2e 35 31 2e 31 38 3a 32 30 31 31   0.200.51.18:2011
+0020  31 20                                             1 
+    Data: 2a6f20572030204e3a72656420302031302e3230302e35312e31383a323031313120
+    [Length: 34]
+
+No.     Time           Source                Destination           Protocol Length Info
+   4641 45.061380      10.200.51.18          10.216.34.16          UDP      80     20116 → 20110 Len=38
+
+Frame 4641: 80 bytes on wire (640 bits), 80 bytes captured (640 bits) on interface unknown, id 0
+Ethernet II, Src: VMware_93:7b:ae (00:50:56:93:7b:ae), Dst: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+    Destination: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        Address: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.200.51.18, Dst: 10.216.34.16
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+    Total Length: 66
+    Identification: 0x903b (36923)
+    010. .... = Flags: 0x2, Don't fragment
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: UDP (17)
+    Header Checksum: 0x3fae [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.200.51.18
+    Destination Address: 10.216.34.16
+User Datagram Protocol, Src Port: 20116, Dst Port: 20110
+Data (38 bytes)
+
+0000  2a 58 20 57 20 30 20 4e 3a 6d 61 67 65 6e 74 61   *X W 0 N:magenta
+0010  20 30 20 31 30 2e 32 30 30 2e 35 31 2e 31 38 3a    0 10.200.51.18:
+0020  32 30 31 31 36 20                                 20116 
+    Data: 2a5820572030204e3a6d6167656e746120302031302e3230302e35312e31383a32303131…
+    [Length: 38]
+
+No.     Time           Source                Destination           Protocol Length Info
+   4781 45.064585      10.216.34.16          10.200.51.18          ICMP     108    Destination unreachable (Port unreachable)
+
+Frame 4781: 108 bytes on wire (864 bits), 108 bytes captured (864 bits) on interface unknown, id 0
+Ethernet II, Src: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e), Dst: VMware_93:7b:ae (00:50:56:93:7b:ae)
+    Destination: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        Address: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.216.34.16, Dst: 10.200.51.18
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0xc0 (DSCP: CS6, ECN: Not-ECT)
+    Total Length: 94
+    Identification: 0x41c5 (16837)
+    000. .... = Flags: 0x0
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 62
+    Protocol: ICMP (1)
+    Header Checksum: 0xcf58 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.216.34.16
+    Destination Address: 10.200.51.18
+Internet Control Message Protocol
+    Type: 3 (Destination unreachable)
+    Code: 3 (Port unreachable)
+    Checksum: 0x67fe [correct]
+    [Checksum Status: Good]
+    Unused: 00000000
+    Internet Protocol Version 4, Src: 10.200.51.18, Dst: 10.216.34.16
+        0100 .... = Version: 4
+        .... 0101 = Header Length: 20 bytes (5)
+        Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        Total Length: 66
+        Identification: 0x903b (36923)
+        010. .... = Flags: 0x2, Don't fragment
+        ...0 0000 0000 0000 = Fragment Offset: 0
+        Time to Live: 62
+        Protocol: UDP (17)
+        Header Checksum: 0x41ae [validation disabled]
+        [Header checksum status: Unverified]
+        Source Address: 10.200.51.18
+        Destination Address: 10.216.34.16
+    User Datagram Protocol, Src Port: 20116, Dst Port: 20110
+Data (38 bytes)
+
+0000  2a 58 20 57 20 30 20 4e 3a 6d 61 67 65 6e 74 61   *X W 0 N:magenta
+0010  20 30 20 31 30 2e 32 30 30 2e 35 31 2e 31 38 3a    0 10.200.51.18:
+0020  32 30 31 31 36 20                                 20116 
+    Data: 2a5820572030204e3a6d6167656e746120302031302e3230302e35312e31383a32303131…
+    [Length: 38]
+
+No.     Time           Source                Destination           Protocol Length Info
+   5026 47.994875      10.200.51.18          10.216.34.16          UDP      46     20110 → 20110 Len=4
+
+Frame 5026: 46 bytes on wire (368 bits), 46 bytes captured (368 bits) on interface unknown, id 0
+Ethernet II, Src: VMware_93:7b:ae (00:50:56:93:7b:ae), Dst: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+    Destination: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        Address: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.200.51.18, Dst: 10.216.34.16
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+    Total Length: 32
+    Identification: 0x9928 (39208)
+    010. .... = Flags: 0x2, Don't fragment
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: UDP (17)
+    Header Checksum: 0x36e3 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.200.51.18
+    Destination Address: 10.216.34.16
+User Datagram Protocol, Src Port: 20110, Dst Port: 20110
+Data (4 bytes)
+
+0000  2a 56 20 47                                       *V G
+    Data: 2a562047
+    [Length: 4]
+
+No.     Time           Source                Destination           Protocol Length Info
+   5172 47.997974      10.216.34.16          10.200.51.18          ICMP     74     Destination unreachable (Port unreachable)
+
+Frame 5172: 74 bytes on wire (592 bits), 74 bytes captured (592 bits) on interface unknown, id 0
+Ethernet II, Src: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e), Dst: VMware_93:7b:ae (00:50:56:93:7b:ae)
+    Destination: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        Address: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.216.34.16, Dst: 10.200.51.18
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0xc0 (DSCP: CS6, ECN: Not-ECT)
+    Total Length: 60
+    Identification: 0x43ee (17390)
+    000. .... = Flags: 0x0
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 62
+    Protocol: ICMP (1)
+    Header Checksum: 0xcd51 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.216.34.16
+    Destination Address: 10.200.51.18
+Internet Control Message Protocol
+    Type: 3 (Destination unreachable)
+    Code: 3 (Port unreachable)
+    Checksum: 0x67dc [correct]
+    [Checksum Status: Good]
+    Unused: 00000000
+    Internet Protocol Version 4, Src: 10.200.51.18, Dst: 10.216.34.16
+        0100 .... = Version: 4
+        .... 0101 = Header Length: 20 bytes (5)
+        Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        Total Length: 32
+        Identification: 0x9928 (39208)
+        010. .... = Flags: 0x2, Don't fragment
+        ...0 0000 0000 0000 = Fragment Offset: 0
+        Time to Live: 62
+        Protocol: UDP (17)
+        Header Checksum: 0x38e3 [validation disabled]
+        [Header checksum status: Unverified]
+        Source Address: 10.200.51.18
+        Destination Address: 10.216.34.16
+    User Datagram Protocol, Src Port: 20110, Dst Port: 20110
+Data (4 bytes)
+
+0000  2a 56 20 47                                       *V G
+    Data: 2a562047
+    [Length: 4]
+
+No.     Time           Source                Destination           Protocol Length Info
+   5411 50.019774      10.200.51.18          10.216.34.16          UDP      77     20115 → 20110 Len=35
+
+Frame 5411: 77 bytes on wire (616 bits), 77 bytes captured (616 bits) on interface unknown, id 0
+Ethernet II, Src: VMware_93:7b:ae (00:50:56:93:7b:ae), Dst: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+    Destination: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        Address: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.200.51.18, Dst: 10.216.34.16
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+    Total Length: 63
+    Identification: 0x997e (39294)
+    010. .... = Flags: 0x2, Don't fragment
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: UDP (17)
+    Header Checksum: 0x366e [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.200.51.18
+    Destination Address: 10.216.34.16
+User Datagram Protocol, Src Port: 20115, Dst Port: 20110
+Data (35 bytes)
+
+0000  2a 3b 20 57 20 30 20 4e 3a 63 79 61 6e 20 30 20   *; W 0 N:cyan 0 
+0010  31 30 2e 32 30 30 2e 35 31 2e 31 38 3a 32 30 31   10.200.51.18:201
+0020  31 35 20                                          15 
+    Data: 2a3b20572030204e3a6379616e20302031302e3230302e35312e31383a323031313520
+    [Length: 35]
+
+No.     Time           Source                Destination           Protocol Length Info
+   5587 50.023126      10.216.34.16          10.200.51.18          ICMP     105    Destination unreachable (Port unreachable)
+
+Frame 5587: 105 bytes on wire (840 bits), 105 bytes captured (840 bits) on interface unknown, id 0
+Ethernet II, Src: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e), Dst: VMware_93:7b:ae (00:50:56:93:7b:ae)
+    Destination: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        Address: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.216.34.16, Dst: 10.200.51.18
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0xc0 (DSCP: CS6, ECN: Not-ECT)
+    Total Length: 91
+    Identification: 0x45c6 (17862)
+    000. .... = Flags: 0x0
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 62
+    Protocol: ICMP (1)
+    Header Checksum: 0xcb5a [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.216.34.16
+    Destination Address: 10.200.51.18
+Internet Control Message Protocol
+    Type: 3 (Destination unreachable)
+    Code: 3 (Port unreachable)
+    Checksum: 0x67fb [correct]
+    [Checksum Status: Good]
+    Unused: 00000000
+    Internet Protocol Version 4, Src: 10.200.51.18, Dst: 10.216.34.16
+        0100 .... = Version: 4
+        .... 0101 = Header Length: 20 bytes (5)
+        Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        Total Length: 63
+        Identification: 0x997e (39294)
+        010. .... = Flags: 0x2, Don't fragment
+        ...0 0000 0000 0000 = Fragment Offset: 0
+        Time to Live: 62
+        Protocol: UDP (17)
+        Header Checksum: 0x386e [validation disabled]
+        [Header checksum status: Unverified]
+        Source Address: 10.200.51.18
+        Destination Address: 10.216.34.16
+    User Datagram Protocol, Src Port: 20115, Dst Port: 20110
+Data (35 bytes)
+
+0000  2a 3b 20 57 20 30 20 4e 3a 63 79 61 6e 20 30 20   *; W 0 N:cyan 0 
+0010  31 30 2e 32 30 30 2e 35 31 2e 31 38 3a 32 30 31   10.200.51.18:201
+0020  31 35 20                                          15 
+    Data: 2a3b20572030204e3a6379616e20302031302e3230302e35312e31383a323031313520
+    [Length: 35]
+
+No.     Time           Source                Destination           Protocol Length Info
+   5786 50.668420      10.216.34.16          10.200.51.18          UDP      60     46168 → 48199 Len=1
+
+Frame 5786: 60 bytes on wire (480 bits), 60 bytes captured (480 bits) on interface unknown, id 0
+Ethernet II, Src: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e), Dst: VMware_93:7b:ae (00:50:56:93:7b:ae)
+    Destination: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        Address: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+    Padding: 0000000000000000000000000000000000
+Internet Protocol Version 4, Src: 10.216.34.16, Dst: 10.200.51.18
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+    Total Length: 29
+    Identification: 0x5e4e (24142)
+    010. .... = Flags: 0x2, Don't fragment
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 62
+    Protocol: UDP (17)
+    Header Checksum: 0x73c0 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.216.34.16
+    Destination Address: 10.200.51.18
+User Datagram Protocol, Src Port: 46168, Dst Port: 48199
+Data (1 byte)
+
+0000  0a                                                .
+    Data: 0a
+    [Length: 1]
+
+No.     Time           Source                Destination           Protocol Length Info
+   5797 54.359352      10.200.51.18          10.216.34.16          UDP      111    20114 → 20110 Len=69
+
+Frame 5797: 111 bytes on wire (888 bits), 111 bytes captured (888 bits) on interface unknown, id 0
+Ethernet II, Src: VMware_93:7b:ae (00:50:56:93:7b:ae), Dst: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+    Destination: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        Address: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.200.51.18, Dst: 10.216.34.16
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+    Total Length: 97
+    Identification: 0xa371 (41841)
+    010. .... = Flags: 0x2, Don't fragment
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: UDP (17)
+    Header Checksum: 0x2c59 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.200.51.18
+    Destination Address: 10.216.34.16
+User Datagram Protocol, Src Port: 20114, Dst Port: 20110
+Data (69 bytes)
+
+0000  2a 56 20 4e 20 34 33 37 39 65 38 65 62 66 30 65   *V N 4379e8ebf0e
+0010  32 62 34 34 30 65 31 36 66 38 35 30 62 36 30 38   2b440e16f850b608
+0020  64 30 36 36 66 31 65 63 64 32 39 61 31 62 39 37   d066f1ecd29a1b97
+0030  66 33 34 36 31 35 66 30 64 35 65 64 64 61 34 35   f34615f0d5edda45
+0040  30 66 36 63 30                                    0f6c0
+    Data: 2a56204e2034333739653865626630653262343430653136663835306236303864303636…
+    [Length: 69]
+
+No.     Time           Source                Destination           Protocol Length Info
+   5965 54.362654      10.216.34.16          10.200.51.18          ICMP     139    Destination unreachable (Port unreachable)
+
+Frame 5965: 139 bytes on wire (1112 bits), 139 bytes captured (1112 bits) on interface unknown, id 0
+Ethernet II, Src: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e), Dst: VMware_93:7b:ae (00:50:56:93:7b:ae)
+    Destination: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        Address: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.216.34.16, Dst: 10.200.51.18
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0xc0 (DSCP: CS6, ECN: Not-ECT)
+    Total Length: 125
+    Identification: 0x4797 (18327)
+    000. .... = Flags: 0x0
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 62
+    Protocol: ICMP (1)
+    Header Checksum: 0xc967 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.216.34.16
+    Destination Address: 10.200.51.18
+Internet Control Message Protocol
+    Type: 3 (Destination unreachable)
+    Code: 3 (Port unreachable)
+    Checksum: 0x681d [correct]
+    [Checksum Status: Good]
+    Unused: 00000000
+    Internet Protocol Version 4, Src: 10.200.51.18, Dst: 10.216.34.16
+        0100 .... = Version: 4
+        .... 0101 = Header Length: 20 bytes (5)
+        Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        Total Length: 97
+        Identification: 0xa371 (41841)
+        010. .... = Flags: 0x2, Don't fragment
+        ...0 0000 0000 0000 = Fragment Offset: 0
+        Time to Live: 62
+        Protocol: UDP (17)
+        Header Checksum: 0x2e59 [validation disabled]
+        [Header checksum status: Unverified]
+        Source Address: 10.200.51.18
+        Destination Address: 10.216.34.16
+    User Datagram Protocol, Src Port: 20114, Dst Port: 20110
+Data (69 bytes)
+
+0000  2a 56 20 4e 20 34 33 37 39 65 38 65 62 66 30 65   *V N 4379e8ebf0e
+0010  32 62 34 34 30 65 31 36 66 38 35 30 62 36 30 38   2b440e16f850b608
+0020  64 30 36 36 66 31 65 63 64 32 39 61 31 62 39 37   d066f1ecd29a1b97
+0030  66 33 34 36 31 35 66 30 64 35 65 64 64 61 34 35   f34615f0d5edda45
+0040  30 66 36 63 30                                    0f6c0
+    Data: 2a56204e2034333739653865626630653262343430653136663835306236303864303636…
+    [Length: 69]
+
+No.     Time           Source                Destination           Protocol Length Info
+   6182 58.200315      10.200.51.18          10.216.34.16          UDP      81     20113 → 20110 Len=39
+
+Frame 6182: 81 bytes on wire (648 bits), 81 bytes captured (648 bits) on interface unknown, id 0
+Ethernet II, Src: VMware_93:7b:ae (00:50:56:93:7b:ae), Dst: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+    Destination: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        Address: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.200.51.18, Dst: 10.216.34.16
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+    Total Length: 67
+    Identification: 0xa62e (42542)
+    010. .... = Flags: 0x2, Don't fragment
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: UDP (17)
+    Header Checksum: 0x29ba [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.200.51.18
+    Destination Address: 10.216.34.16
+User Datagram Protocol, Src Port: 20113, Dst Port: 20110
+Data (39 bytes)
+
+0000  2a 23 20 49 20 35 20 57 65 6c 63 6f 6d 65 20 74   *# I 5 Welcome t
+0010  6f 20 74 68 65 20 43 52 4e 20 54 65 73 74 20 4e   o the CRN Test N
+0020  65 74 77 6f 72 6b 20                              etwork 
+    Data: 2a23204920352057656c636f6d6520746f207468652043524e2054657374204e6574776f…
+    [Length: 39]
+
+No.     Time           Source                Destination           Protocol Length Info
+   6319 58.203379      10.216.34.16          10.200.51.18          ICMP     109    Destination unreachable (Port unreachable)
+
+Frame 6319: 109 bytes on wire (872 bits), 109 bytes captured (872 bits) on interface unknown, id 0
+Ethernet II, Src: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e), Dst: VMware_93:7b:ae (00:50:56:93:7b:ae)
+    Destination: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        Address: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.216.34.16, Dst: 10.200.51.18
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0xc0 (DSCP: CS6, ECN: Not-ECT)
+    Total Length: 95
+    Identification: 0x47c9 (18377)
+    000. .... = Flags: 0x0
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 62
+    Protocol: ICMP (1)
+    Header Checksum: 0xc953 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.216.34.16
+    Destination Address: 10.200.51.18
+Internet Control Message Protocol
+    Type: 3 (Destination unreachable)
+    Code: 3 (Port unreachable)
+    Checksum: 0x67ff [correct]
+    [Checksum Status: Good]
+    Unused: 00000000
+    Internet Protocol Version 4, Src: 10.200.51.18, Dst: 10.216.34.16
+        0100 .... = Version: 4
+        .... 0101 = Header Length: 20 bytes (5)
+        Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        Total Length: 67
+        Identification: 0xa62e (42542)
+        010. .... = Flags: 0x2, Don't fragment
+        ...0 0000 0000 0000 = Fragment Offset: 0
+        Time to Live: 62
+        Protocol: UDP (17)
+        Header Checksum: 0x2bba [validation disabled]
+        [Header checksum status: Unverified]
+        Source Address: 10.200.51.18
+        Destination Address: 10.216.34.16
+    User Datagram Protocol, Src Port: 20113, Dst Port: 20110
+Data (39 bytes)
+
+0000  2a 23 20 49 20 35 20 57 65 6c 63 6f 6d 65 20 74   *# I 5 Welcome t
+0010  6f 20 74 68 65 20 43 52 4e 20 54 65 73 74 20 4e   o the CRN Test N
+0020  65 74 77 6f 72 6b 20                              etwork 
+    Data: 2a23204920352057656c636f6d6520746f207468652043524e2054657374204e6574776f…
+    [Length: 39]
+
+No.     Time           Source                Destination           Protocol Length Info
+   6557 59.268586      10.216.34.16          10.200.51.18          UDP      60     47247 → 47424 Len=1
+
+Frame 6557: 60 bytes on wire (480 bits), 60 bytes captured (480 bits) on interface unknown, id 0
+Ethernet II, Src: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e), Dst: VMware_93:7b:ae (00:50:56:93:7b:ae)
+    Destination: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        Address: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+    Padding: 0000000000000000000000000000000000
+Internet Protocol Version 4, Src: 10.216.34.16, Dst: 10.200.51.18
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+    Total Length: 29
+    Identification: 0x7304 (29444)
+    010. .... = Flags: 0x2, Don't fragment
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 62
+    Protocol: UDP (17)
+    Header Checksum: 0x5f0a [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.216.34.16
+    Destination Address: 10.200.51.18
+User Datagram Protocol, Src Port: 47247, Dst Port: 47424
+Data (1 byte)
+
+0000  0a                                                .
+    Data: 0a
+    [Length: 1]
+
+No.     Time           Source                Destination           Protocol Length Info
+   6568 62.493180      10.200.51.18          10.216.34.16          UDP      78     20112 → 20110 Len=36
+
+Frame 6568: 78 bytes on wire (624 bits), 78 bytes captured (624 bits) on interface unknown, id 0
+Ethernet II, Src: VMware_93:7b:ae (00:50:56:93:7b:ae), Dst: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+    Destination: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        Address: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.200.51.18, Dst: 10.216.34.16
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+    Total Length: 64
+    Identification: 0xa9e3 (43491)
+    010. .... = Flags: 0x2, Don't fragment
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: UDP (17)
+    Header Checksum: 0x2608 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.200.51.18
+    Destination Address: 10.216.34.16
+User Datagram Protocol, Src Port: 20112, Dst Port: 20110
+Data (36 bytes)
+
+0000  2a 74 20 57 20 30 20 4e 3a 67 72 65 65 6e 20 30   *t W 0 N:green 0
+0010  20 31 30 2e 32 30 30 2e 35 31 2e 31 38 3a 32 30    10.200.51.18:20
+0020  31 31 32 20                                       112 
+    Data: 2a7420572030204e3a677265656e20302031302e3230302e35312e31383a323031313220
+    [Length: 36]
+
+No.     Time           Source                Destination           Protocol Length Info
+   6726 62.496166      10.216.34.16          10.200.51.18          ICMP     106    Destination unreachable (Port unreachable)
+
+Frame 6726: 106 bytes on wire (848 bits), 106 bytes captured (848 bits) on interface unknown, id 0
+Ethernet II, Src: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e), Dst: VMware_93:7b:ae (00:50:56:93:7b:ae)
+    Destination: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        Address: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.216.34.16, Dst: 10.200.51.18
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0xc0 (DSCP: CS6, ECN: Not-ECT)
+    Total Length: 92
+    Identification: 0x4a10 (18960)
+    000. .... = Flags: 0x0
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 62
+    Protocol: ICMP (1)
+    Header Checksum: 0xc70f [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.216.34.16
+    Destination Address: 10.200.51.18
+Internet Control Message Protocol
+    Type: 3 (Destination unreachable)
+    Code: 3 (Port unreachable)
+    Checksum: 0x67fc [correct]
+    [Checksum Status: Good]
+    Unused: 00000000
+    Internet Protocol Version 4, Src: 10.200.51.18, Dst: 10.216.34.16
+        0100 .... = Version: 4
+        .... 0101 = Header Length: 20 bytes (5)
+        Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        Total Length: 64
+        Identification: 0xa9e3 (43491)
+        010. .... = Flags: 0x2, Don't fragment
+        ...0 0000 0000 0000 = Fragment Offset: 0
+        Time to Live: 62
+        Protocol: UDP (17)
+        Header Checksum: 0x2808 [validation disabled]
+        [Header checksum status: Unverified]
+        Source Address: 10.200.51.18
+        Destination Address: 10.216.34.16
+    User Datagram Protocol, Src Port: 20112, Dst Port: 20110
+Data (36 bytes)
+
+0000  2a 74 20 57 20 30 20 4e 3a 67 72 65 65 6e 20 30   *t W 0 N:green 0
+0010  20 31 30 2e 32 30 30 2e 35 31 2e 31 38 3a 32 30    10.200.51.18:20
+0020  31 31 32 20                                       112 
+    Data: 2a7420572030204e3a677265656e20302031302e3230302e35312e31383a323031313220
+    [Length: 36]
+
+No.     Time           Source                Destination           Protocol Length Info
+   6943 67.468892      10.216.34.16          10.200.51.18          UDP      60     58129 → 43451 Len=1
+
+Frame 6943: 60 bytes on wire (480 bits), 60 bytes captured (480 bits) on interface unknown, id 0
+Ethernet II, Src: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e), Dst: VMware_93:7b:ae (00:50:56:93:7b:ae)
+    Destination: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        Address: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+    Padding: 0000000000000000000000000000000000
+Internet Protocol Version 4, Src: 10.216.34.16, Dst: 10.200.51.18
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+    Total Length: 29
+    Identification: 0x7e88 (32392)
+    010. .... = Flags: 0x2, Don't fragment
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 62
+    Protocol: UDP (17)
+    Header Checksum: 0x5386 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.216.34.16
+    Destination Address: 10.200.51.18
+User Datagram Protocol, Src Port: 58129, Dst Port: 43451
+Data (1 byte)
+
+0000  0a                                                .
+    Data: 0a
+    [Length: 1]
+
+No.     Time           Source                Destination           Protocol Length Info
+   6954 68.496027      10.200.51.18          10.216.34.16          UDP      76     20111 → 20110 Len=34
+
+Frame 6954: 76 bytes on wire (608 bits), 76 bytes captured (608 bits) on interface unknown, id 0
+Ethernet II, Src: VMware_93:7b:ae (00:50:56:93:7b:ae), Dst: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+    Destination: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        Address: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.200.51.18, Dst: 10.216.34.16
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+    Total Length: 62
+    Identification: 0xb607 (46599)
+    010. .... = Flags: 0x2, Don't fragment
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: UDP (17)
+    Header Checksum: 0x19e6 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.200.51.18
+    Destination Address: 10.216.34.16
+User Datagram Protocol, Src Port: 20111, Dst Port: 20110
+Data (34 bytes)
+
+0000  2a 4d 20 57 20 30 20 4e 3a 72 65 64 20 30 20 31   *M W 0 N:red 0 1
+0010  30 2e 32 30 30 2e 35 31 2e 31 38 3a 32 30 31 31   0.200.51.18:2011
+0020  31 20                                             1 
+    Data: 2a4d20572030204e3a72656420302031302e3230302e35312e31383a323031313120
+    [Length: 34]
+
+No.     Time           Source                Destination           Protocol Length Info
+   7125 68.499688      10.216.34.16          10.200.51.18          ICMP     104    Destination unreachable (Port unreachable)
+
+Frame 7125: 104 bytes on wire (832 bits), 104 bytes captured (832 bits) on interface unknown, id 0
+Ethernet II, Src: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e), Dst: VMware_93:7b:ae (00:50:56:93:7b:ae)
+    Destination: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        Address: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.216.34.16, Dst: 10.200.51.18
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0xc0 (DSCP: CS6, ECN: Not-ECT)
+    Total Length: 90
+    Identification: 0x4bcd (19405)
+    000. .... = Flags: 0x0
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 62
+    Protocol: ICMP (1)
+    Header Checksum: 0xc554 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.216.34.16
+    Destination Address: 10.200.51.18
+Internet Control Message Protocol
+    Type: 3 (Destination unreachable)
+    Code: 3 (Port unreachable)
+    Checksum: 0x67fa [correct]
+    [Checksum Status: Good]
+    Unused: 00000000
+    Internet Protocol Version 4, Src: 10.200.51.18, Dst: 10.216.34.16
+        0100 .... = Version: 4
+        .... 0101 = Header Length: 20 bytes (5)
+        Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        Total Length: 62
+        Identification: 0xb607 (46599)
+        010. .... = Flags: 0x2, Don't fragment
+        ...0 0000 0000 0000 = Fragment Offset: 0
+        Time to Live: 62
+        Protocol: UDP (17)
+        Header Checksum: 0x1be6 [validation disabled]
+        [Header checksum status: Unverified]
+        Source Address: 10.200.51.18
+        Destination Address: 10.216.34.16
+    User Datagram Protocol, Src Port: 20111, Dst Port: 20110
+Data (34 bytes)
+
+0000  2a 4d 20 57 20 30 20 4e 3a 72 65 64 20 30 20 31   *M W 0 N:red 0 1
+0010  30 2e 32 30 30 2e 35 31 2e 31 38 3a 32 30 31 31   0.200.51.18:2011
+0020  31 20                                             1 
+    Data: 2a4d20572030204e3a72656420302031302e3230302e35312e31383a323031313120
+    [Length: 34]
+
+No.     Time           Source                Destination           Protocol Length Info
+   7339 70.071136      10.200.51.18          10.216.34.16          UDP      80     20116 → 20110 Len=38
+
+Frame 7339: 80 bytes on wire (640 bits), 80 bytes captured (640 bits) on interface unknown, id 0
+Ethernet II, Src: VMware_93:7b:ae (00:50:56:93:7b:ae), Dst: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+    Destination: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        Address: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.200.51.18, Dst: 10.216.34.16
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+    Total Length: 66
+    Identification: 0xba16 (47638)
+    010. .... = Flags: 0x2, Don't fragment
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: UDP (17)
+    Header Checksum: 0x15d3 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.200.51.18
+    Destination Address: 10.216.34.16
+User Datagram Protocol, Src Port: 20116, Dst Port: 20110
+Data (38 bytes)
+
+0000  2a 54 20 57 20 30 20 4e 3a 6d 61 67 65 6e 74 61   *T W 0 N:magenta
+0010  20 30 20 31 30 2e 32 30 30 2e 35 31 2e 31 38 3a    0 10.200.51.18:
+0020  32 30 31 31 36 20                                 20116 
+    Data: 2a5420572030204e3a6d6167656e746120302031302e3230302e35312e31383a32303131…
+    [Length: 38]
+
+No.     Time           Source                Destination           Protocol Length Info
+   7480 70.074092      10.216.34.16          10.200.51.18          ICMP     108    Destination unreachable (Port unreachable)
+
+Frame 7480: 108 bytes on wire (864 bits), 108 bytes captured (864 bits) on interface unknown, id 0
+Ethernet II, Src: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e), Dst: VMware_93:7b:ae (00:50:56:93:7b:ae)
+    Destination: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        Address: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.216.34.16, Dst: 10.200.51.18
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0xc0 (DSCP: CS6, ECN: Not-ECT)
+    Total Length: 94
+    Identification: 0x4c11 (19473)
+    000. .... = Flags: 0x0
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 62
+    Protocol: ICMP (1)
+    Header Checksum: 0xc50c [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.216.34.16
+    Destination Address: 10.200.51.18
+Internet Control Message Protocol
+    Type: 3 (Destination unreachable)
+    Code: 3 (Port unreachable)
+    Checksum: 0x67fe [correct]
+    [Checksum Status: Good]
+    Unused: 00000000
+    Internet Protocol Version 4, Src: 10.200.51.18, Dst: 10.216.34.16
+        0100 .... = Version: 4
+        .... 0101 = Header Length: 20 bytes (5)
+        Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        Total Length: 66
+        Identification: 0xba16 (47638)
+        010. .... = Flags: 0x2, Don't fragment
+        ...0 0000 0000 0000 = Fragment Offset: 0
+        Time to Live: 62
+        Protocol: UDP (17)
+        Header Checksum: 0x17d3 [validation disabled]
+        [Header checksum status: Unverified]
+        Source Address: 10.200.51.18
+        Destination Address: 10.216.34.16
+    User Datagram Protocol, Src Port: 20116, Dst Port: 20110
+Data (38 bytes)
+
+0000  2a 54 20 57 20 30 20 4e 3a 6d 61 67 65 6e 74 61   *T W 0 N:magenta
+0010  20 30 20 31 30 2e 32 30 30 2e 35 31 2e 31 38 3a    0 10.200.51.18:
+0020  32 30 31 31 36 20                                 20116 
+    Data: 2a5420572030204e3a6d6167656e746120302031302e3230302e35312e31383a32303131…
+    [Length: 38]
+
+No.     Time           Source                Destination           Protocol Length Info
+   7724 73.004338      10.200.51.18          10.216.34.16          UDP      81     20110 → 20110 Len=39
+
+Frame 7724: 81 bytes on wire (648 bits), 81 bytes captured (648 bits) on interface unknown, id 0
+Ethernet II, Src: VMware_93:7b:ae (00:50:56:93:7b:ae), Dst: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+    Destination: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        Address: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.200.51.18, Dst: 10.216.34.16
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+    Total Length: 67
+    Identification: 0xba1e (47646)
+    010. .... = Flags: 0x2, Don't fragment
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: UDP (17)
+    Header Checksum: 0x15ca [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.200.51.18
+    Destination Address: 10.216.34.16
+User Datagram Protocol, Src Port: 20110, Dst Port: 20110
+Data (39 bytes)
+
+0000  2a 42 20 49 20 35 20 57 65 6c 63 6f 6d 65 20 74   *B I 5 Welcome t
+0010  6f 20 74 68 65 20 43 52 4e 20 54 65 73 74 20 4e   o the CRN Test N
+0020  65 74 77 6f 72 6b 20                              etwork 
+    Data: 2a42204920352057656c636f6d6520746f207468652043524e2054657374204e6574776f…
+    [Length: 39]
+
+No.     Time           Source                Destination           Protocol Length Info
+   7865 73.007526      10.216.34.16          10.200.51.18          ICMP     109    Destination unreachable (Port unreachable)
+
+Frame 7865: 109 bytes on wire (872 bits), 109 bytes captured (872 bits) on interface unknown, id 0
+Ethernet II, Src: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e), Dst: VMware_93:7b:ae (00:50:56:93:7b:ae)
+    Destination: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        Address: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.216.34.16, Dst: 10.200.51.18
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0xc0 (DSCP: CS6, ECN: Not-ECT)
+    Total Length: 95
+    Identification: 0x4e63 (20067)
+    000. .... = Flags: 0x0
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 62
+    Protocol: ICMP (1)
+    Header Checksum: 0xc2b9 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.216.34.16
+    Destination Address: 10.200.51.18
+Internet Control Message Protocol
+    Type: 3 (Destination unreachable)
+    Code: 3 (Port unreachable)
+    Checksum: 0x67ff [correct]
+    [Checksum Status: Good]
+    Unused: 00000000
+    Internet Protocol Version 4, Src: 10.200.51.18, Dst: 10.216.34.16
+        0100 .... = Version: 4
+        .... 0101 = Header Length: 20 bytes (5)
+        Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        Total Length: 67
+        Identification: 0xba1e (47646)
+        010. .... = Flags: 0x2, Don't fragment
+        ...0 0000 0000 0000 = Fragment Offset: 0
+        Time to Live: 62
+        Protocol: UDP (17)
+        Header Checksum: 0x17ca [validation disabled]
+        [Header checksum status: Unverified]
+        Source Address: 10.200.51.18
+        Destination Address: 10.216.34.16
+    User Datagram Protocol, Src Port: 20110, Dst Port: 20110
+Data (39 bytes)
+
+0000  2a 42 20 49 20 35 20 57 65 6c 63 6f 6d 65 20 74   *B I 5 Welcome t
+0010  6f 20 74 68 65 20 43 52 4e 20 54 65 73 74 20 4e   o the CRN Test N
+0020  65 74 77 6f 72 6b 20                              etwork 
+    Data: 2a42204920352057656c636f6d6520746f207468652043524e2054657374204e6574776f…
+    [Length: 39]
+
+No.     Time           Source                Destination           Protocol Length Info
+   8109 75.029267      10.200.51.18          10.216.34.16          UDP      46     20115 → 20110 Len=4
+
+Frame 8109: 46 bytes on wire (368 bits), 46 bytes captured (368 bits) on interface unknown, id 0
+Ethernet II, Src: VMware_93:7b:ae (00:50:56:93:7b:ae), Dst: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+    Destination: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        Address: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.200.51.18, Dst: 10.216.34.16
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+    Total Length: 32
+    Identification: 0xbb7b (47995)
+    010. .... = Flags: 0x2, Don't fragment
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: UDP (17)
+    Header Checksum: 0x1490 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.200.51.18
+    Destination Address: 10.216.34.16
+User Datagram Protocol, Src Port: 20115, Dst Port: 20110
+Data (4 bytes)
+
+0000  2a 44 20 47                                       *D G
+    Data: 2a442047
+    [Length: 4]
+
+No.     Time           Source                Destination           Protocol Length Info
+   8241 75.032540      10.216.34.16          10.200.51.18          ICMP     74     Destination unreachable (Port unreachable)
+
+Frame 8241: 74 bytes on wire (592 bits), 74 bytes captured (592 bits) on interface unknown, id 0
+Ethernet II, Src: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e), Dst: VMware_93:7b:ae (00:50:56:93:7b:ae)
+    Destination: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        Address: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.216.34.16, Dst: 10.200.51.18
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0xc0 (DSCP: CS6, ECN: Not-ECT)
+    Total Length: 60
+    Identification: 0x4ed3 (20179)
+    000. .... = Flags: 0x0
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 62
+    Protocol: ICMP (1)
+    Header Checksum: 0xc26c [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.216.34.16
+    Destination Address: 10.200.51.18
+Internet Control Message Protocol
+    Type: 3 (Destination unreachable)
+    Code: 3 (Port unreachable)
+    Checksum: 0x67dc [correct]
+    [Checksum Status: Good]
+    Unused: 00000000
+    Internet Protocol Version 4, Src: 10.200.51.18, Dst: 10.216.34.16
+        0100 .... = Version: 4
+        .... 0101 = Header Length: 20 bytes (5)
+        Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        Total Length: 32
+        Identification: 0xbb7b (47995)
+        010. .... = Flags: 0x2, Don't fragment
+        ...0 0000 0000 0000 = Fragment Offset: 0
+        Time to Live: 62
+        Protocol: UDP (17)
+        Header Checksum: 0x1690 [validation disabled]
+        [Header checksum status: Unverified]
+        Source Address: 10.200.51.18
+        Destination Address: 10.216.34.16
+    User Datagram Protocol, Src Port: 20115, Dst Port: 20110
+Data (4 bytes)
+
+0000  2a 44 20 47                                       *D G
+    Data: 2a442047
+    [Length: 4]
+
+No.     Time           Source                Destination           Protocol Length Info
+   8494 79.367781      10.200.51.18          10.216.34.16          UDP      46     20114 → 20110 Len=4
+
+Frame 8494: 46 bytes on wire (368 bits), 46 bytes captured (368 bits) on interface unknown, id 0
+Ethernet II, Src: VMware_93:7b:ae (00:50:56:93:7b:ae), Dst: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+    Destination: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        Address: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.200.51.18, Dst: 10.216.34.16
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+    Total Length: 32
+    Identification: 0xc69a (50842)
+    010. .... = Flags: 0x2, Don't fragment
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: UDP (17)
+    Header Checksum: 0x0971 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.200.51.18
+    Destination Address: 10.216.34.16
+User Datagram Protocol, Src Port: 20114, Dst Port: 20110
+Data (4 bytes)
+
+0000  2a 61 20 47                                       *a G
+    Data: 2a612047
+    [Length: 4]
+
+No.     Time           Source                Destination           Protocol Length Info
+   8663 79.371276      10.216.34.16          10.200.51.18          ICMP     74     Destination unreachable (Port unreachable)
+
+Frame 8663: 74 bytes on wire (592 bits), 74 bytes captured (592 bits) on interface unknown, id 0
+Ethernet II, Src: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e), Dst: VMware_93:7b:ae (00:50:56:93:7b:ae)
+    Destination: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        Address: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.216.34.16, Dst: 10.200.51.18
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0xc0 (DSCP: CS6, ECN: Not-ECT)
+    Total Length: 60
+    Identification: 0x5259 (21081)
+    000. .... = Flags: 0x0
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 62
+    Protocol: ICMP (1)
+    Header Checksum: 0xbee6 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.216.34.16
+    Destination Address: 10.200.51.18
+Internet Control Message Protocol
+    Type: 3 (Destination unreachable)
+    Code: 3 (Port unreachable)
+    Checksum: 0x67dc [correct]
+    [Checksum Status: Good]
+    Unused: 00000000
+    Internet Protocol Version 4, Src: 10.200.51.18, Dst: 10.216.34.16
+        0100 .... = Version: 4
+        .... 0101 = Header Length: 20 bytes (5)
+        Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        Total Length: 32
+        Identification: 0xc69a (50842)
+        010. .... = Flags: 0x2, Don't fragment
+        ...0 0000 0000 0000 = Fragment Offset: 0
+        Time to Live: 62
+        Protocol: UDP (17)
+        Header Checksum: 0x0b71 [validation disabled]
+        [Header checksum status: Unverified]
+        Source Address: 10.200.51.18
+        Destination Address: 10.216.34.16
+    User Datagram Protocol, Src Port: 20114, Dst Port: 20110
+Data (4 bytes)
+
+0000  2a 61 20 47                                       *a G
+    Data: 2a612047
+    [Length: 4]
+
+No.     Time           Source                Destination           Protocol Length Info
+   8869 79.490460      10.216.34.16          10.200.51.18          TCP      74     38496 → 8044 [SYN] Seq=0 Win=64240 Len=0 MSS=1360 SACK_PERM TSval=3733940497 TSecr=0 WS=128
+
+Frame 8869: 74 bytes on wire (592 bits), 74 bytes captured (592 bits) on interface unknown, id 0
+Ethernet II, Src: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e), Dst: VMware_93:7b:ae (00:50:56:93:7b:ae)
+    Destination: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        Address: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.216.34.16, Dst: 10.200.51.18
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+    Total Length: 60
+    Identification: 0xcd61 (52577)
+    010. .... = Flags: 0x2, Don't fragment
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 62
+    Protocol: TCP (6)
+    Header Checksum: 0x0499 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.216.34.16
+    Destination Address: 10.200.51.18
+Transmission Control Protocol, Src Port: 38496, Dst Port: 8044, Seq: 0, Len: 0
+    Source Port: 38496
+    Destination Port: 8044
+    [Stream index: 0]
+    [Conversation completeness: Incomplete, DATA (15)]
+    [TCP Segment Len: 0]
+    Sequence Number: 0    (relative sequence number)
+    Sequence Number (raw): 3218082389
+    [Next Sequence Number: 1    (relative sequence number)]
+    Acknowledgment Number: 0
+    Acknowledgment number (raw): 0
+    1010 .... = Header Length: 40 bytes (10)
+    Flags: 0x002 (SYN)
+    Window: 64240
+    [Calculated window size: 64240]
+    Checksum: 0x1b1e [unverified]
+    [Checksum Status: Unverified]
+    Urgent Pointer: 0
+    Options: (20 bytes), Maximum segment size, SACK permitted, Timestamps, No-Operation (NOP), Window scale
+        TCP Option - Maximum segment size: 1360 bytes
+        TCP Option - SACK permitted
+        TCP Option - Timestamps: TSval 3733940497, TSecr 0
+        TCP Option - No-Operation (NOP)
+        TCP Option - Window scale: 7 (multiply by 128)
+            Kind: Window Scale (3)
+            Length: 3
+            Shift count: 7
+            [Multiplier: 128]
+    [Timestamps]
+
+No.     Time           Source                Destination           Protocol Length Info
+   8870 79.490561      10.200.51.18          10.216.34.16          TCP      74     8044 → 38496 [SYN, ACK] Seq=0 Ack=1 Win=28960 Len=0 MSS=1460 SACK_PERM TSval=1633469171 TSecr=3733940497 WS=128
+
+Frame 8870: 74 bytes on wire (592 bits), 74 bytes captured (592 bits) on interface unknown, id 0
+Ethernet II, Src: VMware_93:7b:ae (00:50:56:93:7b:ae), Dst: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+    Destination: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        Address: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.200.51.18, Dst: 10.216.34.16
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+    Total Length: 60
+    Identification: 0x0000 (0)
+    010. .... = Flags: 0x2, Don't fragment
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: TCP (6)
+    Header Checksum: 0xcffa [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.200.51.18
+    Destination Address: 10.216.34.16
+Transmission Control Protocol, Src Port: 8044, Dst Port: 38496, Seq: 0, Ack: 1, Len: 0
+    Source Port: 8044
+    Destination Port: 38496
+    [Stream index: 0]
+    [Conversation completeness: Incomplete, DATA (15)]
+    [TCP Segment Len: 0]
+    Sequence Number: 0    (relative sequence number)
+    Sequence Number (raw): 3258578409
+    [Next Sequence Number: 1    (relative sequence number)]
+    Acknowledgment Number: 1    (relative ack number)
+    Acknowledgment number (raw): 3218082390
+    1010 .... = Header Length: 40 bytes (10)
+    Flags: 0x012 (SYN, ACK)
+    Window: 28960
+    [Calculated window size: 28960]
+    Checksum: 0x6af0 [unverified]
+    [Checksum Status: Unverified]
+    Urgent Pointer: 0
+    Options: (20 bytes), Maximum segment size, SACK permitted, Timestamps, No-Operation (NOP), Window scale
+        TCP Option - Maximum segment size: 1460 bytes
+        TCP Option - SACK permitted
+        TCP Option - Timestamps: TSval 1633469171, TSecr 3733940497
+        TCP Option - No-Operation (NOP)
+        TCP Option - Window scale: 7 (multiply by 128)
+            Kind: Window Scale (3)
+            Length: 3
+            Shift count: 7
+            [Multiplier: 128]
+    [Timestamps]
+    [SEQ/ACK analysis]
+
+No.     Time           Source                Destination           Protocol Length Info
+   8871 79.494222      10.216.34.16          10.200.51.18          TCP      66     38496 → 8044 [ACK] Seq=1 Ack=1 Win=64256 Len=0 TSval=3733940501 TSecr=1633469171
+
+Frame 8871: 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface unknown, id 0
+Ethernet II, Src: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e), Dst: VMware_93:7b:ae (00:50:56:93:7b:ae)
+    Destination: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        Address: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.216.34.16, Dst: 10.200.51.18
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+    Total Length: 52
+    Identification: 0xcd62 (52578)
+    010. .... = Flags: 0x2, Don't fragment
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 62
+    Protocol: TCP (6)
+    Header Checksum: 0x04a0 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.216.34.16
+    Destination Address: 10.200.51.18
+Transmission Control Protocol, Src Port: 38496, Dst Port: 8044, Seq: 1, Ack: 1, Len: 0
+    Source Port: 38496
+    Destination Port: 8044
+    [Stream index: 0]
+    [Conversation completeness: Incomplete, DATA (15)]
+    [TCP Segment Len: 0]
+    Sequence Number: 1    (relative sequence number)
+    Sequence Number (raw): 3218082390
+    [Next Sequence Number: 1    (relative sequence number)]
+    Acknowledgment Number: 1    (relative ack number)
+    Acknowledgment number (raw): 3258578410
+    1000 .... = Header Length: 32 bytes (8)
+    Flags: 0x010 (ACK)
+    Window: 502
+    [Calculated window size: 64256]
+    [Window size scaling factor: 128]
+    Checksum: 0x65f8 [unverified]
+    [Checksum Status: Unverified]
+    Urgent Pointer: 0
+    Options: (12 bytes), No-Operation (NOP), No-Operation (NOP), Timestamps
+        TCP Option - No-Operation (NOP)
+        TCP Option - No-Operation (NOP)
+        TCP Option - Timestamps: TSval 3733940501, TSecr 1633469171
+    [Timestamps]
+    [SEQ/ACK analysis]
+
+No.     Time           Source                Destination           Protocol Length Info
+   8872 79.495267      10.200.51.18          10.216.34.16          TCP      240    8044 → 38496 [PSH, ACK] Seq=1 Ack=1 Win=29056 Len=174 TSval=1633469175 TSecr=3733940501
+
+Frame 8872: 240 bytes on wire (1920 bits), 240 bytes captured (1920 bits) on interface unknown, id 0
+Ethernet II, Src: VMware_93:7b:ae (00:50:56:93:7b:ae), Dst: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+    Destination: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        Address: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.200.51.18, Dst: 10.216.34.16
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+    Total Length: 226
+    Identification: 0xac63 (44131)
+    010. .... = Flags: 0x2, Don't fragment
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: TCP (6)
+    Header Checksum: 0x22f1 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.200.51.18
+    Destination Address: 10.216.34.16
+Transmission Control Protocol, Src Port: 8044, Dst Port: 38496, Seq: 1, Ack: 1, Len: 174
+    Source Port: 8044
+    Destination Port: 38496
+    [Stream index: 0]
+    [Conversation completeness: Incomplete, DATA (15)]
+    [TCP Segment Len: 174]
+    Sequence Number: 1    (relative sequence number)
+    Sequence Number (raw): 3258578410
+    [Next Sequence Number: 175    (relative sequence number)]
+    Acknowledgment Number: 1    (relative ack number)
+    Acknowledgment number (raw): 3218082390
+    1000 .... = Header Length: 32 bytes (8)
+    Flags: 0x018 (PSH, ACK)
+    Window: 227
+    [Calculated window size: 29056]
+    [Window size scaling factor: 128]
+    Checksum: 0x6b96 [unverified]
+    [Checksum Status: Unverified]
+    Urgent Pointer: 0
+    Options: (12 bytes), No-Operation (NOP), No-Operation (NOP), Timestamps
+        TCP Option - No-Operation (NOP)
+        TCP Option - No-Operation (NOP)
+        TCP Option - Timestamps: TSval 1633469175, TSecr 3733940501
+    [Timestamps]
+    [SEQ/ACK analysis]
+    TCP payload (174 bytes)
+Data (174 bytes)
+
+0000  50 72 69 6e 74 54 61 73 74 69 63 20 31 30 30 30   PrintTastic 1000
+0010  30 20 50 72 69 6e 74 20 53 65 72 76 65 72 0a 43   0 Print Server.C
+0020  6f 6d 6d 61 6e 64 73 0a 73 74 61 74 75 73 20 3a   ommands.status :
+0030  20 72 65 70 6f 72 74 20 70 72 69 6e 74 65 72 20    report printer 
+0040  73 74 61 74 75 73 0a 74 65 73 74 20 3a 20 70 72   status.test : pr
+0050  69 6e 74 20 61 20 74 65 73 74 20 70 61 67 65 0a   int a test page.
+0060  65 78 69 74 20 3a 20 64 69 73 63 6f 6e 6e 65 63   exit : disconnec
+0070  74 20 66 72 6f 6d 20 70 72 69 6e 74 20 73 65 72   t from print ser
+0080  76 65 72 0a 73 65 63 72 65 74 20 3a 20 73 74 61   ver.secret : sta
+0090  72 74 20 61 20 63 6f 6d 6d 61 6e 64 20 70 72 6f   rt a command pro
+00a0  6d 70 74 20 61 73 20 61 64 6d 69 6e 0a 0a         mpt as admin..
+    Data: 5072696e74546173746963203130303030205072696e74205365727665720a436f6d6d61…
+    [Length: 174]
+
+No.     Time           Source                Destination           Protocol Length Info
+   8873 79.497836      10.216.34.16          10.200.51.18          TCP      66     38496 → 8044 [ACK] Seq=1 Ack=175 Win=64128 Len=0 TSval=3733940506 TSecr=1633469175
+
+Frame 8873: 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface unknown, id 0
+Ethernet II, Src: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e), Dst: VMware_93:7b:ae (00:50:56:93:7b:ae)
+    Destination: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        Address: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.216.34.16, Dst: 10.200.51.18
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+    Total Length: 52
+    Identification: 0xcd63 (52579)
+    010. .... = Flags: 0x2, Don't fragment
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 62
+    Protocol: TCP (6)
+    Header Checksum: 0x049f [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.216.34.16
+    Destination Address: 10.200.51.18
+Transmission Control Protocol, Src Port: 38496, Dst Port: 8044, Seq: 1, Ack: 175, Len: 0
+    Source Port: 38496
+    Destination Port: 8044
+    [Stream index: 0]
+    [Conversation completeness: Incomplete, DATA (15)]
+    [TCP Segment Len: 0]
+    Sequence Number: 1    (relative sequence number)
+    Sequence Number (raw): 3218082390
+    [Next Sequence Number: 1    (relative sequence number)]
+    Acknowledgment Number: 175    (relative ack number)
+    Acknowledgment number (raw): 3258578584
+    1000 .... = Header Length: 32 bytes (8)
+    Flags: 0x010 (ACK)
+    Window: 501
+    [Calculated window size: 64128]
+    [Window size scaling factor: 128]
+    Checksum: 0x6542 [unverified]
+    [Checksum Status: Unverified]
+    Urgent Pointer: 0
+    Options: (12 bytes), No-Operation (NOP), No-Operation (NOP), Timestamps
+        TCP Option - No-Operation (NOP)
+        TCP Option - No-Operation (NOP)
+        TCP Option - Timestamps: TSval 3733940506, TSecr 1633469175
+    [Timestamps]
+    [SEQ/ACK analysis]
+
+No.     Time           Source                Destination           Protocol Length Info
+   8885 83.210786      10.200.51.18          10.216.34.16          UDP      77     20113 → 20110 Len=35
+
+Frame 8885: 77 bytes on wire (616 bits), 77 bytes captured (616 bits) on interface unknown, id 0
+Ethernet II, Src: VMware_93:7b:ae (00:50:56:93:7b:ae), Dst: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+    Destination: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        Address: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.200.51.18, Dst: 10.216.34.16
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+    Total Length: 63
+    Identification: 0xcd39 (52537)
+    010. .... = Flags: 0x2, Don't fragment
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: UDP (17)
+    Header Checksum: 0x02b3 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.200.51.18
+    Destination Address: 10.216.34.16
+User Datagram Protocol, Src Port: 20113, Dst Port: 20110
+Data (35 bytes)
+
+0000  2a 3e 20 57 20 30 20 4e 3a 62 6c 75 65 20 30 20   *> W 0 N:blue 0 
+0010  31 30 2e 32 30 30 2e 35 31 2e 31 38 3a 32 30 31   10.200.51.18:201
+0020  31 33 20                                          13 
+    Data: 2a3e20572030204e3a626c756520302031302e3230302e35312e31383a323031313320
+    [Length: 35]
+
+No.     Time           Source                Destination           Protocol Length Info
+   9024 83.214253      10.216.34.16          10.200.51.18          ICMP     105    Destination unreachable (Port unreachable)
+
+Frame 9024: 105 bytes on wire (840 bits), 105 bytes captured (840 bits) on interface unknown, id 0
+Ethernet II, Src: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e), Dst: VMware_93:7b:ae (00:50:56:93:7b:ae)
+    Destination: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        Address: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.216.34.16, Dst: 10.200.51.18
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0xc0 (DSCP: CS6, ECN: Not-ECT)
+    Total Length: 91
+    Identification: 0x53cc (21452)
+    000. .... = Flags: 0x0
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 62
+    Protocol: ICMP (1)
+    Header Checksum: 0xbd54 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.216.34.16
+    Destination Address: 10.200.51.18
+Internet Control Message Protocol
+    Type: 3 (Destination unreachable)
+    Code: 3 (Port unreachable)
+    Checksum: 0x67fb [correct]
+    [Checksum Status: Good]
+    Unused: 00000000
+    Internet Protocol Version 4, Src: 10.200.51.18, Dst: 10.216.34.16
+        0100 .... = Version: 4
+        .... 0101 = Header Length: 20 bytes (5)
+        Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        Total Length: 63
+        Identification: 0xcd39 (52537)
+        010. .... = Flags: 0x2, Don't fragment
+        ...0 0000 0000 0000 = Fragment Offset: 0
+        Time to Live: 62
+        Protocol: UDP (17)
+        Header Checksum: 0x04b3 [validation disabled]
+        [Header checksum status: Unverified]
+        Source Address: 10.200.51.18
+        Destination Address: 10.216.34.16
+    User Datagram Protocol, Src Port: 20113, Dst Port: 20110
+Data (35 bytes)
+
+0000  2a 3e 20 57 20 30 20 4e 3a 62 6c 75 65 20 30 20   *> W 0 N:blue 0 
+0010  31 30 2e 32 30 30 2e 35 31 2e 31 38 3a 32 30 31   10.200.51.18:201
+0020  31 33 20                                          13 
+    Data: 2a3e20572030204e3a626c756520302031302e3230302e35312e31383a323031313320
+    [Length: 35]
+
+No.     Time           Source                Destination           Protocol Length Info
+   9270 87.501719      10.200.51.18          10.216.34.16          UDP      81     20112 → 20110 Len=39
+
+Frame 9270: 81 bytes on wire (648 bits), 81 bytes captured (648 bits) on interface unknown, id 0
+Ethernet II, Src: VMware_93:7b:ae (00:50:56:93:7b:ae), Dst: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+    Destination: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        Address: IETF-VRRP-VRID_03 (00:00:5e:00:01:03)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.200.51.18, Dst: 10.216.34.16
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+    Total Length: 67
+    Identification: 0xd13d (53565)
+    010. .... = Flags: 0x2, Don't fragment
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: UDP (17)
+    Header Checksum: 0xfeaa [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.200.51.18
+    Destination Address: 10.216.34.16
+User Datagram Protocol, Src Port: 20112, Dst Port: 20110
+Data (39 bytes)
+
+0000  2a 7c 20 49 20 35 20 57 65 6c 63 6f 6d 65 20 74   *| I 5 Welcome t
+0010  6f 20 74 68 65 20 43 52 4e 20 54 65 73 74 20 4e   o the CRN Test N
+0020  65 74 77 6f 72 6b 20                              etwork 
+    Data: 2a7c204920352057656c636f6d6520746f207468652043524e2054657374204e6574776f…
+    [Length: 39]
+
+No.     Time           Source                Destination           Protocol Length Info
+   9420 87.504849      10.216.34.16          10.200.51.18          ICMP     109    Destination unreachable (Port unreachable)
+
+Frame 9420: 109 bytes on wire (872 bits), 109 bytes captured (872 bits) on interface unknown, id 0
+Ethernet II, Src: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e), Dst: VMware_93:7b:ae (00:50:56:93:7b:ae)
+    Destination: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        Address: VMware_93:7b:ae (00:50:56:93:7b:ae)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        Address: ExtremeN_93:9a:1e (b4:2d:56:93:9a:1e)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 10.216.34.16, Dst: 10.200.51.18
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0xc0 (DSCP: CS6, ECN: Not-ECT)
+    Total Length: 95
+    Identification: 0x55c1 (21953)
+    000. .... = Flags: 0x0
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 62
+    Protocol: ICMP (1)
+    Header Checksum: 0xbb5b [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.216.34.16
+    Destination Address: 10.200.51.18
+Internet Control Message Protocol
+    Type: 3 (Destination unreachable)
+    Code: 3 (Port unreachable)
+    Checksum: 0x67ff [correct]
+    [Checksum Status: Good]
+    Unused: 00000000
+    Internet Protocol Version 4, Src: 10.200.51.18, Dst: 10.216.34.16
+        0100 .... = Version: 4
+        .... 0101 = Header Length: 20 bytes (5)
+        Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        Total Length: 67
+        Identification: 0xd13d (53565)
+        010. .... = Flags: 0x2, Don't fragment
+        ...0 0000 0000 0000 = Fragment Offset: 0
+        Time to Live: 62
+        Protocol: UDP (17)
+        Header Checksum: 0x00ab [validation disabled]
+        [Header checksum status: Unverified]
+        Source Address: 10.200.51.18
+        Destination Address: 10.216.34.16
+    User Datagram Protocol, Src Port: 20112, Dst Port: 20110
+Data (39 bytes)
+
+0000  2a 7c 20 49 20 35 20 57 65 6c 63 6f 6d 65 20 74   *| I 5 Welcome t
+0010  6f 20 74 68 65 20 43 52 4e 20 54 65 73 74 20 4e   o the CRN Test N
+0020  65 74 77 6f 72 6b 20                              etwork 
+    Data: 2a7c204920352057656c636f6d6520746f207468652043524e2054657374204e6574776f…
+    [Length: 39]
